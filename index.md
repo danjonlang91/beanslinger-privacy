@@ -4,8 +4,8 @@ title: Privacy Policy — Bean Slinger
 
 # Privacy Policy — Bean Slinger
 
-**Last updated: 30 September 2026**
-**Effective: 30 September 2026**
+**Last updated: 5 December 2026**
+**Effective: 5 December 2026**
 
 ---
 
@@ -55,6 +55,8 @@ us with personal data, contact us at **danjonlang91@hotmail.com** and we will ac
 - In the UK, EEA, Switzerland and certain US states, you are asked **before** personalised
   advertising is enabled, and **you can change that choice at any time** from the **i**
   button on the main menu → AD PRIVACY SETTINGS.
+- On **iPhone**, Apple's "Allow tracking?" prompt also asks you. If you don't allow it, your
+  device's advertising identifier is not available to the Game or to Google (Section 6).
 - If your consent cannot be established for any reason, the Game defaults to
   **non-personalised** advertising rather than assuming permission.
 - We do not sell your personal data.
@@ -81,8 +83,8 @@ debugging and game balancing.
 - **These logs are stored on your device and are not currently transmitted to us.**
 - They do not contain your name, email address, or contact details.
 - If this changes in a future version — for example if we add an opt-in crash or analytics
-  reporting service — we will update this policy and the Google Play Data safety
-  disclosure **before** that version is released.
+  reporting service — we will update this policy, the Google Play Data safety disclosure and
+  the App Store privacy details **before** that version is released.
 
 ### 4.3 Online leaderboards (optional, only if you choose to post)
 The first time you open Overtime, the Game asks whether you want to post your Overtime
@@ -98,6 +100,8 @@ If you say yes, we process:
 | Your **Overtime results**: the line (3/4/5 lanes), the score, how long the run lasted, beans sorted and gold banked, and when it was posted | To rank you, and to check the score is possible | The score and rank: **everyone**. The rest: nobody but us |
 | **Reports** you make about other players' nicknames (which nickname, and when) | To remove offensive names | Nobody but us |
 | Your **IP address**, as part of each request | To deliver the request and to limit abuse (rate limiting). We do **not** log or store it | Our hosting providers, transiently |
+| **iPhone only:** an **App Attest key** — a key created by your iPhone for this installation of the Game, and Apple's confirmation that it belongs to the genuine Game on a genuine iPhone (Apple's App Attest service) | To check that posted scores come from the real Game, not a modified copy | Nobody but us |
+| **Android only:** a **Play Integrity verdict** from Google, saying whether the Game and device are genuine | The same reason as above | Nobody but us |
 
 - **Where it is stored:** Google Firebase (Cloud Firestore, London region) and processed by
   our gateway on Cloudflare Workers. The gateway is the only thing that reads or writes the
@@ -119,7 +123,7 @@ AdMob**. When you play, Google's advertising software may collect and process:
 
 | Data | Used for |
 |---|---|
-| **Android Advertising ID (AAID)** and **App Set ID** | Serving and measuring ads; frequency capping; fraud prevention |
+| **Device identifiers for advertising** — on Android, the **Android Advertising ID (AAID)** and **App Set ID**; on iPhone, the **Identifier for Advertisers (IDFA)**, only if you allow tracking, and the **Identifier for Vendors (IDFV)** | Serving and measuring ads; frequency capping; fraud prevention |
 | **IP address** (which may be used to estimate approximate location, such as country or region) | Serving ads, analytics, fraud prevention |
 | **In-app activity relating to ads** — app launches, taps, ad views and completions | Serving and measuring ads; analytics |
 | **Device and diagnostic information** — device model, operating system version, app launch time, performance and stability data | Analytics; fraud prevention |
@@ -140,9 +144,10 @@ You can read Google's policies here:
   https://policies.google.com/technologies/partner-sites
 - Google Advertising — https://policies.google.com/technologies/ads
 
-**You can reset or delete your Advertising ID at any time** in your device settings, under
-*Settings → Privacy → Ads* (the exact path varies by device and Android version). Deleting
-it stops it being used to personalise advertising.
+**You can reset or delete your Advertising ID at any time** in your device settings. On
+Android, under *Settings → Privacy → Ads* (the exact path varies by device and Android
+version); deleting it stops it being used to personalise advertising. On iPhone, the
+advertising identifier is only available if you allow tracking (Section 6).
 
 ---
 
@@ -155,6 +160,11 @@ asks whether you agree to your data being used for personalised advertising.
 - **You can change or withdraw your choice at any time.** In the Game, tap the round **i**
   button on the main menu, then **AD PRIVACY SETTINGS**. This re-opens the same consent form. (If your region has no consent choices to make, the Game will tell you
   so rather than showing an empty form.)
+- **On iPhone**, after the consent step Apple's own prompt asks whether the Game may track
+  you across other companies' apps and websites. If you choose **Ask App Not to Track**, your
+  device's advertising identifier (IDFA) is not available to the Game or to Google, and ads are
+  not personalised using it. You can change this at any time in your iPhone's **Settings →
+  Privacy & Security → Tracking**.
 - Withdrawing consent does not stop advertising — the Game remains free and ad-funded —
   but the advertisements you see will be **non-personalised**.
 - Withdrawing consent does not affect the lawfulness of any processing carried out before
@@ -287,6 +297,9 @@ than from features of the Game, and are listed here for completeness):
 | `ACCESS_ADSERVICES_AD_ID`, `ACCESS_ADSERVICES_ATTRIBUTION`, `ACCESS_ADSERVICES_TOPICS` | Android Privacy Sandbox advertising APIs |
 | `FOREGROUND_SERVICE`, `WAKE_LOCK`, `BIND_JOB_SERVICE` | Background work performed by Google Play services on the advertising software's behalf |
 
+**On iPhone** the Game asks for one permission: **App Tracking Transparency** (Apple's
+"Allow tracking?" prompt), described in Section 6. It needs no other permission.
+
 The Game does **not** request access to your location, camera, microphone, contacts,
 photos, files, calendar, call/SMS data, or any device storage outside its own private
 folder. It holds **no** location permission of any kind: the approximate location described
@@ -299,7 +312,8 @@ in Section 5 is derived by Google from your IP address, not read from your devic
 The Game contains **no real-money purchases**. We do not collect or process payment
 information of any kind.
 
-If purchases are added in future, they will be processed by **Google Play Billing**; we would
+If purchases are added in future, they will be processed by **Google Play Billing** on Android
+and by **Apple's App Store** on iPhone; we would
 not receive or store your payment card details, and this policy would be updated before any
 such feature is released.
 
@@ -315,10 +329,14 @@ The Game uses the following third-party services:
   choose to post) — https://firebase.google.com/support/privacy
 - **Cloudflare Workers** (our leaderboard gateway, only if you choose to post) —
   https://www.cloudflare.com/privacypolicy/
+- **Apple App Attest** (iPhone only, checks leaderboard posts come from the genuine Game) and
+  **Google Play Integrity** (Android only, the same check) —
+  https://www.apple.com/legal/privacy/ and https://policies.google.com/privacy
 
 We do not permit these services to use your data for purposes other than providing their
 service to us, save as described in their own policies. AdMob and the User Messaging
-Platform are the only third-party software embedded in the Game. Firebase and Cloudflare are
+Platform are the only third-party software embedded in the Game, plus Google's Play Integrity
+library in the Android version. App Attest is part of the iPhone's own operating system. Firebase and Cloudflare are
 reached over the internet, and only for the leaderboards.
 
 ---
